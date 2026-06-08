@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-mayak-dark text-slate-100 antialiased;
+    }
+}
+
+@layer components {
+    .card {
+        @apply rounded-xl border border-slate-700/50 bg-slate-800/50 p-6 backdrop-blur-sm;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-mayak-cyan px-4 py-2 text-sm font-semibold text-mayak-dark transition hover:bg-mayak-light hover:shadow-lg hover:shadow-mayak-cyan/20;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-600 bg-slate-700/50 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-mayak-cyan/50 hover:bg-slate-700;
+    }
+
+    .btn-purple {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-mayak-purple px-4 py-2 text-sm font-semibold text-white transition hover:bg-mayak-indigo hover:shadow-lg hover:shadow-mayak-purple/20;
+    }
+
+    .input-field {
+        @apply w-full rounded-lg border border-slate-600 bg-slate-900/50 px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:border-mayak-cyan focus:outline-none focus:ring-1 focus:ring-mayak-cyan;
+    }
+
+    .chip {
+        @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+    }
+
+    .table-th {
+        @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-slate-400;
+    }
+
+    .table-td {
+        @apply whitespace-nowrap px-4 py-3 text-sm text-slate-300;
+    }
+}
